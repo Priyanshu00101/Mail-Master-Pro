@@ -1,0 +1,242 @@
+[
+  {
+    "id": "099ee1bc-6551-43b0-8cd5-700366f2caae",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Summer Product Launch 2026",
+    "subject": "☀️ Summer Collection is Here - Exclusive Early Access",
+    "body": "<div style=\"font-family: Arial, sans-serif;\"><h1 style=\"color: #f59e0b;\">Summer Collection 2026</h1><p>Get exclusive early access to our hottest products this season.</p></div>",
+    "status": "completed",
+    "recipients": [
+      "sarah@techcorp.com",
+      "mike@innovatelab.io",
+      "lisa@globalreach.com",
+      "david@nexuscorp.net",
+      "emma@brightpath.org",
+      "james@digitaledge.co",
+      "olivia@startupzone.com",
+      "robert@cloudsync.io",
+      "amy@marketpro.com",
+      "chris@webflow.dev"
+    ],
+    "contactGroupId": null,
+    "scheduledAt": "2026-05-25T14:09:24.116Z",
+    "completedAt": "2026-05-26T14:09:24.116Z",
+    "stats": {
+      "sent": 10,
+      "delivered": 9,
+      "opened": 7,
+      "clicked": 4,
+      "bounced": 1
+    },
+    "templateId": null,
+    "createdAt": "2026-05-20T14:09:24.116Z",
+    "updatedAt": "2026-05-26T14:09:24.116Z"
+  },
+  {
+    "id": "cb170ba9-1820-4415-90f8-92b2e7cbf932",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Weekly Newsletter - Tech Digest",
+    "subject": "📰 This Week in Tech: AI, Cloud, and More",
+    "body": "<div style=\"font-family: Arial, sans-serif;\"><h1 style=\"color: #3b82f6;\">Tech Digest Weekly</h1><p>Your curated roundup of the most important tech news this week.</p></div>",
+    "status": "running",
+    "recipients": [
+      "sarah@techcorp.com",
+      "mike@innovatelab.io",
+      "lisa@globalreach.com",
+      "david@nexuscorp.net",
+      "emma@brightpath.org",
+      "james@digitaledge.co",
+      "jennifer@datastream.ai",
+      "mark@codeforge.io"
+    ],
+    "contactGroupId": null,
+    "scheduledAt": "2026-06-02T14:09:24.116Z",
+    "completedAt": null,
+    "stats": {
+      "sent": 5,
+      "delivered": 5,
+      "opened": 3,
+      "clicked": 1,
+      "bounced": 0
+    },
+    "templateId": null,
+    "createdAt": "2026-05-30T14:09:24.116Z",
+    "updatedAt": "2026-06-02T14:09:24.116Z"
+  },
+  {
+    "id": "d34f4bed-da3b-4119-811d-4ee6e2cae839",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Customer Onboarding Sequence",
+    "subject": "Getting Started with MailMaster Pro",
+    "body": "<div style=\"font-family: Arial, sans-serif;\"><h1 style=\"color: #10b981;\">Welcome to MailMaster Pro</h1><p>Let us help you get set up and start sending amazing emails in minutes.</p></div>",
+    "status": "scheduled",
+    "recipients": [
+      "newuser1@example.com",
+      "newuser2@example.com",
+      "newuser3@example.com",
+      "newuser4@example.com",
+      "newuser5@example.com"
+    ],
+    "contactGroupId": null,
+    "scheduledAt": "2026-06-07T14:09:24.116Z",
+    "completedAt": null,
+    "stats": {
+      "sent": 0,
+      "delivered": 0,
+      "opened": 0,
+      "clicked": 0,
+      "bounced": 0
+    },
+    "templateId": null,
+    "createdAt": "2026-06-01T14:09:24.116Z",
+    "updatedAt": "2026-06-03T14:09:24.116Z"
+  },
+  {
+    "id": "99e1d425-2672-4f66-979b-87f6c1d92165",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Black Friday Mega Sale",
+    "subject": "🔥 Black Friday: 70% Off Everything!",
+    "body": "<div style=\"font-family: Arial, sans-serif;\"><h1 style=\"color: #ef4444;\">BLACK FRIDAY MEGA SALE</h1><p>Our biggest sale of the year! Don't miss these incredible deals.</p></div>",
+    "status": "draft",
+    "recipients": [
+      "sarah@techcorp.com",
+      "mike@innovatelab.io",
+      "lisa@globalreach.com",
+      "emma@brightpath.org",
+      "olivia@startupzone.com",
+      "amy@marketpro.com",
+      "rachel@mediaworks.com",
+      "sophia@designhub.co"
+    ],
+    "contactGroupId": null,
+    "scheduledAt": null,
+    "completedAt": null,
+    "stats": {
+      "sent": 0,
+      "delivered": 0,
+      "opened": 0,
+      "clicked": 0,
+      "bounced": 0
+    },
+    "templateId": null,
+    "createdAt": "2026-06-02T14:09:24.116Z",
+    "updatedAt": "2026-06-03T14:09:24.116Z"
+  },
+  {
+    "id": "7eba30d5-de7b-4e28-9014-79d64f64c2ca",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Q3 Client Re-engagement",
+    "subject": "We Miss You! Come Back for a Special Offer",
+    "body": "<div style=\"font-family: Arial, sans-serif;\"><h1 style=\"color: #8b5cf6;\">We Miss You!</h1><p>It's been a while since we last connected. Here's a special offer just for you.</p></div>",
+    "status": "paused",
+    "recipients": [
+      "david@nexuscorp.net",
+      "chris@webflow.dev",
+      "alex@futuretech.net",
+      "jennifer@datastream.ai",
+      "mark@codeforge.io",
+      "rachel@mediaworks.com"
+    ],
+    "contactGroupId": null,
+    "scheduledAt": "2026-05-30T14:09:24.116Z",
+    "completedAt": null,
+    "stats": {
+      "sent": 3,
+      "delivered": 3,
+      "opened": 2,
+      "clicked": 1,
+      "bounced": 0
+    },
+    "templateId": null,
+    "createdAt": "2026-05-27T14:09:24.116Z",
+    "updatedAt": "2026-05-30T14:09:24.116Z"
+  },
+  {
+    "id": "03855c1b-5fcc-4880-a035-3ab285282c1b",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "College Placement",
+    "subject": "for college",
+    "body": "<p>adjkajdakjdnakjd,</p>",
+    "status": "scheduled",
+    "recipients": [
+      "alex.nguyen@futuretech.net",
+      "amy.thompson@marketpro.com",
+      "chris.anderson@webflow.dev",
+      "david.wilson@nexuscorp.net",
+      "emma.garcia@brightpath.org",
+      "james.brown@digitaledge.co",
+      "jennifer.lee@datastream.ai",
+      "lisa.patel@globalreach.com",
+      "mark.davis@codeforge.io",
+      "mike.chen@innovatelab.io",
+      "olivia.taylor@startupzone.com",
+      "wizardoo9009950095@gmail.com",
+      "rachel.white@mediaworks.com",
+      "robert.martinez@cloudsync.io",
+      "sarah.johnson@techcorp.com",
+      "sophia.clark@designhub.co"
+    ],
+    "contactGroupId": null,
+    "scheduledAt": "2027-02-20T13:23",
+    "completedAt": null,
+    "stats": {
+      "sent": 0,
+      "delivered": 0,
+      "opened": 0,
+      "clicked": 0,
+      "bounced": 0
+    },
+    "templateId": null,
+    "createdAt": "2026-06-04T15:11:38.263Z",
+    "updatedAt": "2026-06-04T15:12:07.537Z"
+  },
+  {
+    "id": "146cdab4-04bb-4359-8b72-89e514aacb65",
+    "userId": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "name": "cgdcg",
+    "subject": "cvbvcvcxc",
+    "body": "",
+    "status": "draft",
+    "recipients": [
+      "pg05974@gmail.com"
+    ],
+    "contactGroupId": null,
+    "scheduledAt": null,
+    "completedAt": null,
+    "stats": {
+      "sent": 0,
+      "delivered": 0,
+      "opened": 0,
+      "clicked": 0,
+      "bounced": 0
+    },
+    "templateId": null,
+    "createdAt": "2026-06-05T05:52:05.364Z",
+    "updatedAt": "2026-06-05T05:52:05.364Z"
+  },
+  {
+    "id": "5cbffa4f-4643-4c56-9bff-7bdf0848e5b2",
+    "userId": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "name": "jhj",
+    "subject": "hnhjh",
+    "body": "<p>jjj</p>",
+    "status": "draft",
+    "recipients": [
+      "priyaaanshugupta0001@gmail.com",
+      "pg05974@gmail.com"
+    ],
+    "contactGroupId": null,
+    "scheduledAt": null,
+    "completedAt": null,
+    "stats": {
+      "sent": 0,
+      "delivered": 0,
+      "opened": 0,
+      "clicked": 0,
+      "bounced": 0
+    },
+    "templateId": null,
+    "createdAt": "2026-06-05T05:54:04.695Z",
+    "updatedAt": "2026-06-05T05:54:04.695Z"
+  }
+]

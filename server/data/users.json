@@ -1,0 +1,62 @@
+[
+  {
+    "id": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Admin User",
+    "email": "admin@mailmaster.com",
+    "password": "$2a$04$WSIr7ZmM2Ff93GDdC91BDOVhTOheCE1iWS4yD2b8WD48ZW16wu7yW",
+    "avatar": null,
+    "role": "admin",
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "autoSave": true
+    },
+    "createdAt": "2026-05-05T14:09:24.113Z",
+    "updatedAt": "2026-06-04T14:09:24.099Z"
+  },
+  {
+    "id": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Demo User",
+    "email": "user@demo.com",
+    "password": "$2a$04$nOI/9Uzz71G1KiICSJCrEOBMtweNHxUTbf31o9.ChVXr2nNiX4Cqq",
+    "avatar": null,
+    "role": "admin",
+    "preferences": {
+      "theme": "light",
+      "notifications": true,
+      "autoSave": false
+    },
+    "createdAt": "2026-05-20T14:09:24.114Z",
+    "updatedAt": "2026-06-04T14:09:24.099Z"
+  },
+  {
+    "id": "4653fd6a-c059-48da-82e7-994c0c1e0d79",
+    "name": "Priyanshu Singh",
+    "email": "priyanshu@gmail.com",
+    "password": "$2a$04$ScJZ7Hjy1E46fwJjqBU9W.6xj5y9Yi.FNiDDXpY.yQr/hiYqxcuQ6",
+    "avatar": null,
+    "role": "admin",
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "autoSave": true
+    },
+    "createdAt": "2026-06-04T15:01:55.004Z",
+    "updatedAt": "2026-06-04T15:01:55.004Z"
+  },
+  {
+    "id": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "name": "Priyanshu Gupta",
+    "email": "pg05974@gmail.com",
+    "password": "$2a$04$kLjdXefcu66EPLAWJOwnBuqfWXOXcG41WGv6egv4NJqjLC3wMpzBO",
+    "avatar": null,
+    "role": "admin",
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "autoSave": true
+    },
+    "createdAt": "2026-06-05T05:50:05.395Z",
+    "updatedAt": "2026-06-05T05:50:05.395Z"
+  }
+]

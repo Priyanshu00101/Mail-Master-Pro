@@ -1,0 +1,350 @@
+[
+  {
+    "id": "5e97ad44-e88f-4318-ad06-e4165396fbff",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "to": [
+      "sarah.johnson@techcorp.com"
+    ],
+    "cc": [
+      "cc@example.com"
+    ],
+    "bcc": [],
+    "subject": "Q3 Marketing Strategy Review",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Q3 Marketing Strategy Review</h2>\n  <p>Dear sarah johnson,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-05-12T08:51:08.459Z",
+    "attachments": [
+      {
+        "name": "report.pdf",
+        "size": 245000
+      }
+    ],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": true,
+    "createdAt": "2026-05-12T08:11:45.522Z",
+    "updatedAt": "2026-05-12T08:11:45.522Z"
+  },
+  {
+    "id": "71c79cfc-86da-45d7-bd9e-a1a84f9169a5",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "mike.chen@innovatelab.io"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Welcome to MailMaster Pro!",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Welcome to MailMaster Pro!</h2>\n  <p>Dear mike chen,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-05-21T09:46:35.060Z",
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-21T09:36:44.251Z",
+    "updatedAt": "2026-05-21T09:36:44.251Z"
+  },
+  {
+    "id": "5533c2bf-9b41-4d73-b718-bb1e911f160f",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "lisa.patel@globalreach.com",
+      "team@globalreach.com"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Monthly Newsletter - June 2026",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Monthly Newsletter - June 2026</h2>\n  <p>Dear lisa patel,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-05-28T15:54:21.668Z",
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-28T15:07:43.208Z",
+    "updatedAt": "2026-05-28T15:07:43.208Z"
+  },
+  {
+    "id": "7808dd6b-4d7d-496f-afa3-c1354c8dfedf",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "to": [
+      "david.wilson@nexuscorp.net"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Partnership Opportunity with TechVentures",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Partnership Opportunity with TechVentures</h2>\n  <p>Dear david wilson,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-05-14T05:38:36.914Z",
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-14T05:01:12.353Z",
+    "updatedAt": "2026-05-14T05:01:12.353Z"
+  },
+  {
+    "id": "4ebac0b5-8fa8-4126-80db-8a64ff45be25",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "emma.garcia@brightpath.org"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Product Launch Announcement - CloudSync 3.0",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Product Launch Announcement - CloudSync 3.0</h2>\n  <p>Dear emma garcia,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-05-07T01:47:13.974Z",
+    "attachments": [
+      {
+        "name": "report.pdf",
+        "size": 245000
+      }
+    ],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-07T01:39:41.998Z",
+    "updatedAt": "2026-05-07T01:39:41.998Z"
+  },
+  {
+    "id": "eb0bdb9c-2689-42c4-a61c-7c8ce6245e6a",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "james.brown@digitaledge.co"
+    ],
+    "cc": [
+      "cc@example.com"
+    ],
+    "bcc": [],
+    "subject": "Team Meeting Notes - Sprint Planning",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Team Meeting Notes - Sprint Planning</h2>\n  <p>Dear james brown,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-05-30T22:34:49.421Z",
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": true,
+    "createdAt": "2026-05-30T22:11:22.005Z",
+    "updatedAt": "2026-05-30T22:11:22.005Z"
+  },
+  {
+    "id": "4358e91e-e346-496f-ab22-67acf4ffa3f7",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "to": [
+      "olivia.taylor@startupzone.com"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Invoice #INV-2026-0847 Attached",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Invoice #INV-2026-0847 Attached</h2>\n  <p>Dear olivia taylor,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-05-13T11:08:25.783Z",
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-13T10:49:35.551Z",
+    "updatedAt": "2026-05-13T10:49:35.551Z"
+  },
+  {
+    "id": "bd2e9eb0-6c16-4875-be10-7d2fedc75a3d",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "robert.martinez@cloudsync.io"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Customer Feedback Summary Report",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Customer Feedback Summary Report</h2>\n  <p>Dear robert martinez,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "draft",
+    "scheduledAt": null,
+    "sentAt": null,
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-12T17:03:40.451Z",
+    "updatedAt": "2026-05-12T17:03:40.451Z"
+  },
+  {
+    "id": "2d50eea2-4c18-41d6-a836-4844cfe253f5",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "amy.thompson@marketpro.com",
+      "sales@marketpro.com"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Upcoming Webinar: Email Marketing Best Practices",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Upcoming Webinar: Email Marketing Best Practices</h2>\n  <p>Dear amy thompson,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "draft",
+    "scheduledAt": null,
+    "sentAt": null,
+    "attachments": [
+      {
+        "name": "report.pdf",
+        "size": 245000
+      }
+    ],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-08T07:33:16.469Z",
+    "updatedAt": "2026-05-08T07:33:16.469Z"
+  },
+  {
+    "id": "47b03b1b-fe76-4beb-a3fa-a664cb4da1e6",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "to": [
+      "chris.anderson@webflow.dev"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Holiday Season Promotion Campaign",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Holiday Season Promotion Campaign</h2>\n  <p>Dear chris anderson,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "draft",
+    "scheduledAt": null,
+    "sentAt": null,
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-21T21:34:43.869Z",
+    "updatedAt": "2026-05-21T21:34:43.869Z"
+  },
+  {
+    "id": "3ba8bde1-fd43-41cc-9feb-38ed4c997b1c",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "jennifer.lee@datastream.ai"
+    ],
+    "cc": [
+      "cc@example.com"
+    ],
+    "bcc": [],
+    "subject": "Security Update: Two-Factor Authentication",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Security Update: Two-Factor Authentication</h2>\n  <p>Dear jennifer lee,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "scheduled",
+    "scheduledAt": "2026-06-15T14:09:24.115Z",
+    "sentAt": null,
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": true,
+    "createdAt": "2026-05-28T19:23:46.506Z",
+    "updatedAt": "2026-05-28T19:23:46.506Z"
+  },
+  {
+    "id": "aa7a917b-235b-4e63-b442-ac306d97690d",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "mark.davis@codeforge.io"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Annual Performance Review Schedule",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Annual Performance Review Schedule</h2>\n  <p>Dear mark davis,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "scheduled",
+    "scheduledAt": "2026-06-16T14:09:24.115Z",
+    "sentAt": null,
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-28T09:10:38.473Z",
+    "updatedAt": "2026-05-28T09:10:38.473Z"
+  },
+  {
+    "id": "578eb6c5-5bbd-45ea-b12f-a94ed3855a43",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "to": [
+      "rachel.white@mediaworks.com"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "New Feature Release: Campaign Analytics Dashboard",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">New Feature Release: Campaign Analytics Dashboard</h2>\n  <p>Dear rachel white,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-05-15T11:55:11.543Z",
+    "attachments": [
+      {
+        "name": "report.pdf",
+        "size": 245000
+      }
+    ],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-15T11:35:20.864Z",
+    "updatedAt": "2026-05-15T11:35:20.864Z"
+  },
+  {
+    "id": "93a2058b-d822-4094-a6fe-30d330efe7e9",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "alex.nguyen@futuretech.net"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Re: Collaboration Proposal from Nexus Corp",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Re: Collaboration Proposal from Nexus Corp</h2>\n  <p>Dear alex nguyen,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "draft",
+    "scheduledAt": null,
+    "sentAt": null,
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-29T21:55:50.436Z",
+    "updatedAt": "2026-05-29T21:55:50.436Z"
+  },
+  {
+    "id": "63536ae6-5ca8-4c41-8f84-5faf07d18dca",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "sophia.clark@designhub.co"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "Weekly Digest: Top Performing Campaigns",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <h2 style=\"color: #2563eb;\">Weekly Digest: Top Performing Campaigns</h2>\n  <p>Dear sophia clark,</p>\n  <p>Thank you for your continued partnership. We're excited to share some important updates with you regarding our latest initiatives and upcoming milestones.</p>\n  <p>Please find the detailed information below and don't hesitate to reach out if you have any questions or need further clarification.</p>\n  <p>Best regards,<br/>The MailMaster Pro Team</p>\n</div>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-05-19T01:46:33.308Z",
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-05-19T00:52:00.393Z",
+    "updatedAt": "2026-05-19T00:52:00.393Z"
+  },
+  {
+    "id": "ab2cc5d8-59b6-4ddb-9494-1f1494b6557f",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "to": [
+      "wizardoo9009950095@gmail.com"
+    ],
+    "cc": [],
+    "bcc": [],
+    "subject": "tetsing",
+    "body": "<p>helo form nodemailer</p>",
+    "status": "sent",
+    "scheduledAt": null,
+    "sentAt": "2026-06-04T14:55:06.423Z",
+    "attachments": [],
+    "templateId": null,
+    "campaignId": null,
+    "favorite": false,
+    "createdAt": "2026-06-04T14:55:06.424Z",
+    "updatedAt": "2026-06-04T14:55:06.424Z"
+  }
+]

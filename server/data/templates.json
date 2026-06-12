@@ -1,0 +1,122 @@
+[
+  {
+    "id": "3525a729-3e61-4e25-bf34-9afa080a070f",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Professional Welcome Email",
+    "subject": "Welcome to {{company}}!",
+    "body": "<div style=\"font-family: 'Helvetica Neue', Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #ffffff;\">\n  <div style=\"background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px 30px; text-align: center; border-radius: 8px 8px 0 0;\">\n    <h1 style=\"color: white; margin: 0; font-size: 28px;\">Welcome Aboard! 🎉</h1>\n    <p style=\"color: rgba(255,255,255,0.9); margin-top: 10px;\">We're thrilled to have you join us</p>\n  </div>\n  <div style=\"padding: 30px; background: #f8fafc; border: 1px solid #e2e8f0;\">\n    <p style=\"color: #334155; font-size: 16px; line-height: 1.6;\">Hi {{name}},</p>\n    <p style=\"color: #334155; font-size: 16px; line-height: 1.6;\">Welcome to <strong>{{company}}</strong>! Your account has been successfully created and you're all set to get started.</p>\n    <div style=\"text-align: center; margin: 30px 0;\">\n      <a href=\"#\" style=\"background: #667eea; color: white; padding: 14px 32px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 16px;\">Get Started Now</a>\n    </div>\n    <p style=\"color: #64748b; font-size: 14px;\">If you have any questions, our support team is here to help 24/7.</p>\n  </div>\n  <div style=\"padding: 20px 30px; text-align: center; background: #1e293b; border-radius: 0 0 8px 8px;\">\n    <p style=\"color: #94a3b8; font-size: 12px; margin: 0;\">© 2026 {{company}}. All rights reserved.</p>\n  </div>\n</div>",
+    "category": "welcome",
+    "favorite": true,
+    "usageCount": 47,
+    "createdAt": "2026-05-13T09:57:51.693Z",
+    "updatedAt": "2026-05-31T17:52:18.113Z"
+  },
+  {
+    "id": "46de2d9e-2c1f-4f03-9c1a-5bc242e53033",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Monthly Newsletter",
+    "subject": "{{month}} Newsletter - What's New",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #ffffff;\">\n  <div style=\"background: #0f172a; padding: 30px; text-align: center;\">\n    <h1 style=\"color: #38bdf8; margin: 0; font-size: 24px;\">📬 Monthly Newsletter</h1>\n    <p style=\"color: #94a3b8; margin-top: 8px;\">{{month}} Edition</p>\n  </div>\n  <div style=\"padding: 30px;\">\n    <h2 style=\"color: #1e293b; border-bottom: 2px solid #38bdf8; padding-bottom: 10px;\">Top Stories This Month</h2>\n    <div style=\"margin: 20px 0; padding: 15px; background: #f1f5f9; border-radius: 8px;\">\n      <h3 style=\"color: #334155; margin-top: 0;\">🚀 Feature Spotlight</h3>\n      <p style=\"color: #64748b;\">Discover our latest features designed to boost your productivity and streamline your workflow.</p>\n    </div>\n    <div style=\"margin: 20px 0; padding: 15px; background: #f1f5f9; border-radius: 8px;\">\n      <h3 style=\"color: #334155; margin-top: 0;\">📊 Industry Insights</h3>\n      <p style=\"color: #64748b;\">Key trends and data-driven insights from the email marketing industry this month.</p>\n    </div>\n    <div style=\"margin: 20px 0; padding: 15px; background: #f1f5f9; border-radius: 8px;\">\n      <h3 style=\"color: #334155; margin-top: 0;\">💡 Pro Tips</h3>\n      <p style=\"color: #64748b;\">Expert advice to optimize your email campaigns and increase engagement rates.</p>\n    </div>\n    <div style=\"text-align: center; margin-top: 30px;\">\n      <a href=\"#\" style=\"background: #38bdf8; color: #0f172a; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: bold;\">Read Full Newsletter</a>\n    </div>\n  </div>\n</div>",
+    "category": "newsletter",
+    "favorite": true,
+    "usageCount": 23,
+    "createdAt": "2026-06-03T23:29:18.664Z",
+    "updatedAt": "2026-06-01T15:51:48.074Z"
+  },
+  {
+    "id": "79f2013a-bfe4-4724-9724-9259c3cd20a3",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Product Launch Announcement",
+    "subject": "Introducing {{product}} - The Future is Here",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <div style=\"background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%); padding: 40px; text-align: center; border-radius: 8px 8px 0 0;\">\n    <p style=\"color: rgba(255,255,255,0.8); text-transform: uppercase; letter-spacing: 3px; margin: 0; font-size: 12px;\">Now Available</p>\n    <h1 style=\"color: white; margin: 10px 0 0; font-size: 32px;\">{{product}}</h1>\n    <p style=\"color: rgba(255,255,255,0.9); font-size: 18px;\">The future of email marketing is here</p>\n  </div>\n  <div style=\"padding: 30px; background: #fff;\">\n    <p style=\"color: #374151; font-size: 16px; line-height: 1.6;\">We're incredibly excited to announce the launch of <strong>{{product}}</strong> — our most ambitious release yet.</p>\n    <div style=\"display: flex; gap: 20px; margin: 25px 0;\">\n      <div style=\"flex: 1; text-align: center; padding: 20px; background: #fef3c7; border-radius: 8px;\">\n        <div style=\"font-size: 28px;\">⚡</div>\n        <h3 style=\"color: #92400e; margin: 8px 0 4px;\">Lightning Fast</h3>\n        <p style=\"color: #78716c; font-size: 13px; margin: 0;\">3x faster performance</p>\n      </div>\n    </div>\n    <div style=\"text-align: center; margin: 30px 0;\">\n      <a href=\"#\" style=\"background: linear-gradient(135deg, #f59e0b, #ef4444); color: white; padding: 16px 40px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 16px;\">Try It Now →</a>\n    </div>\n  </div>\n</div>",
+    "category": "marketing",
+    "favorite": false,
+    "usageCount": 12,
+    "createdAt": "2026-05-30T06:24:43.753Z",
+    "updatedAt": "2026-05-31T23:17:43.777Z"
+  },
+  {
+    "id": "70b204f9-b2d7-4e46-bf8e-81aa80b13ba1",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Order Confirmation",
+    "subject": "Order Confirmed - #{{orderNumber}}",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #ffffff;\">\n  <div style=\"background: #059669; padding: 30px; text-align: center; border-radius: 8px 8px 0 0;\">\n    <div style=\"font-size: 48px;\">✓</div>\n    <h1 style=\"color: white; margin: 10px 0 0;\">Order Confirmed!</h1>\n    <p style=\"color: rgba(255,255,255,0.8);\">Order #{{orderNumber}}</p>\n  </div>\n  <div style=\"padding: 30px;\">\n    <p style=\"color: #374151; font-size: 16px;\">Hi {{name}},</p>\n    <p style=\"color: #374151; font-size: 16px;\">Thank you for your purchase! We've received your order and it's being processed.</p>\n    <div style=\"background: #f0fdf4; border: 1px solid #86efac; border-radius: 8px; padding: 20px; margin: 20px 0;\">\n      <h3 style=\"color: #166534; margin-top: 0;\">Order Summary</h3>\n      <table style=\"width: 100%; border-collapse: collapse;\">\n        <tr><td style=\"padding: 8px 0; color: #374151;\">Item</td><td style=\"text-align: right; color: #374151;\">{{item}}</td></tr>\n        <tr><td style=\"padding: 8px 0; color: #374151;\">Quantity</td><td style=\"text-align: right; color: #374151;\">{{qty}}</td></tr>\n        <tr style=\"border-top: 1px solid #86efac;\"><td style=\"padding: 8px 0; color: #374151; font-weight: bold;\">Total</td><td style=\"text-align: right; color: #374151; font-weight: bold;\">{{total}}</td></tr>\n      </table>\n    </div>\n    <div style=\"text-align: center; margin: 25px 0;\">\n      <a href=\"#\" style=\"background: #059669; color: white; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: bold;\">Track Your Order</a>\n    </div>\n  </div>\n</div>",
+    "category": "transactional",
+    "favorite": false,
+    "usageCount": 89,
+    "createdAt": "2026-06-01T13:14:01.627Z",
+    "updatedAt": "2026-06-03T23:52:34.837Z"
+  },
+  {
+    "id": "bacb9624-b4c7-49ac-8baf-f13f0b57c6ab",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Security Alert Notification",
+    "subject": "🔒 Security Alert: {{alertType}}",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <div style=\"background: #dc2626; padding: 30px; text-align: center; border-radius: 8px 8px 0 0;\">\n    <div style=\"font-size: 40px;\">🔒</div>\n    <h1 style=\"color: white; margin: 10px 0 0;\">Security Alert</h1>\n  </div>\n  <div style=\"padding: 30px; background: #fff; border: 1px solid #fecaca;\">\n    <p style=\"color: #374151; font-size: 16px;\">Hi {{name}},</p>\n    <p style=\"color: #374151; font-size: 16px;\">We detected unusual activity on your account. Here are the details:</p>\n    <div style=\"background: #fef2f2; border-left: 4px solid #dc2626; padding: 15px; margin: 20px 0; border-radius: 0 4px 4px 0;\">\n      <p style=\"margin: 0; color: #991b1b;\"><strong>Alert:</strong> {{alertType}}</p>\n      <p style=\"margin: 5px 0 0; color: #991b1b;\"><strong>Time:</strong> {{time}}</p>\n      <p style=\"margin: 5px 0 0; color: #991b1b;\"><strong>Location:</strong> {{location}}</p>\n    </div>\n    <p style=\"color: #374151;\">If this was you, no action is needed. Otherwise, please secure your account immediately.</p>\n    <div style=\"text-align: center; margin: 25px 0;\">\n      <a href=\"#\" style=\"background: #dc2626; color: white; padding: 14px 32px; border-radius: 6px; text-decoration: none; font-weight: bold;\">Secure My Account</a>\n    </div>\n  </div>\n</div>",
+    "category": "notification",
+    "favorite": false,
+    "usageCount": 34,
+    "createdAt": "2026-05-25T00:08:08.258Z",
+    "updatedAt": "2026-06-03T07:01:44.987Z"
+  },
+  {
+    "id": "3c824cfe-baee-4c75-b858-592b2e6cf3f3",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Seasonal Promotion",
+    "subject": "🎄 {{season}} Sale - Up to {{discount}}% Off!",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <div style=\"background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%); padding: 40px; text-align: center; border-radius: 8px 8px 0 0;\">\n    <p style=\"color: rgba(255,255,255,0.8); font-size: 14px; margin: 0;\">LIMITED TIME OFFER</p>\n    <h1 style=\"color: white; margin: 10px 0; font-size: 36px;\">{{season}} SALE</h1>\n    <div style=\"background: rgba(255,255,255,0.2); display: inline-block; padding: 10px 30px; border-radius: 30px;\">\n      <span style=\"color: white; font-size: 24px; font-weight: bold;\">UP TO {{discount}}% OFF</span>\n    </div>\n  </div>\n  <div style=\"padding: 30px; background: #fff;\">\n    <p style=\"color: #374151; font-size: 16px; text-align: center;\">Don't miss our biggest sale of the season! Incredible deals on all products.</p>\n    <div style=\"text-align: center; margin: 30px 0;\">\n      <a href=\"#\" style=\"background: linear-gradient(135deg, #7c3aed, #db2777); color: white; padding: 16px 40px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 18px;\">Shop Now 🛍️</a>\n    </div>\n    <p style=\"color: #9ca3af; font-size: 12px; text-align: center;\">Offer valid until {{expiry}}. Terms and conditions apply.</p>\n  </div>\n</div>",
+    "category": "marketing",
+    "favorite": true,
+    "usageCount": 56,
+    "createdAt": "2026-05-29T17:21:13.480Z",
+    "updatedAt": "2026-06-03T19:18:52.650Z"
+  },
+  {
+    "id": "cd945a20-bdd1-42c9-a3b4-4b8c5b2473f1",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Event Invitation",
+    "subject": "You're Invited: {{eventName}}",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;\">\n  <div style=\"background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%); padding: 40px; text-align: center; border-radius: 8px 8px 0 0;\">\n    <p style=\"color: rgba(255,255,255,0.8); font-size: 14px; margin: 0;\">YOU'RE INVITED</p>\n    <h1 style=\"color: white; margin: 10px 0; font-size: 28px;\">{{eventName}}</h1>\n    <p style=\"color: rgba(255,255,255,0.9);\">{{eventDate}} | {{eventLocation}}</p>\n  </div>\n  <div style=\"padding: 30px; background: #fff;\">\n    <p style=\"color: #374151; font-size: 16px;\">Hi {{name}},</p>\n    <p style=\"color: #374151; font-size: 16px;\">We'd love for you to join us at <strong>{{eventName}}</strong>! This exclusive event brings together industry leaders for a day of insights and networking.</p>\n    <div style=\"background: #eff6ff; padding: 20px; border-radius: 8px; margin: 20px 0;\">\n      <p style=\"margin: 5px 0; color: #1e40af;\"><strong>📅 Date:</strong> {{eventDate}}</p>\n      <p style=\"margin: 5px 0; color: #1e40af;\"><strong>📍 Location:</strong> {{eventLocation}}</p>\n      <p style=\"margin: 5px 0; color: #1e40af;\"><strong>🕐 Time:</strong> {{eventTime}}</p>\n    </div>\n    <div style=\"text-align: center; margin: 25px 0;\">\n      <a href=\"#\" style=\"background: linear-gradient(135deg, #0ea5e9, #6366f1); color: white; padding: 14px 36px; border-radius: 6px; text-decoration: none; font-weight: bold;\">RSVP Now</a>\n    </div>\n  </div>\n</div>",
+    "category": "custom",
+    "favorite": false,
+    "usageCount": 18,
+    "createdAt": "2026-06-01T06:30:36.781Z",
+    "updatedAt": "2026-06-03T01:33:03.851Z"
+  },
+  {
+    "id": "5e6c6313-c637-4712-9dd7-c52d62850bb6",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Password Reset",
+    "subject": "Reset Your Password",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #ffffff;\">\n  <div style=\"background: #1e293b; padding: 30px; text-align: center; border-radius: 8px 8px 0 0;\">\n    <h1 style=\"color: white; margin: 0;\">🔐 Password Reset</h1>\n  </div>\n  <div style=\"padding: 30px;\">\n    <p style=\"color: #374151; font-size: 16px;\">Hi {{name}},</p>\n    <p style=\"color: #374151; font-size: 16px;\">We received a request to reset your password. Click the button below to create a new password.</p>\n    <div style=\"text-align: center; margin: 30px 0;\">\n      <a href=\"#\" style=\"background: #3b82f6; color: white; padding: 14px 32px; border-radius: 6px; text-decoration: none; font-weight: bold;\">Reset Password</a>\n    </div>\n    <div style=\"background: #fef3c7; padding: 15px; border-radius: 6px; margin: 20px 0;\">\n      <p style=\"color: #92400e; margin: 0; font-size: 14px;\">⚠️ This link will expire in 24 hours. If you didn't request a password reset, please ignore this email.</p>\n    </div>\n    <p style=\"color: #9ca3af; font-size: 12px;\">For security, this request was received from {{device}} at {{time}}.</p>\n  </div>\n</div>",
+    "category": "transactional",
+    "favorite": false,
+    "usageCount": 102,
+    "createdAt": "2026-06-04T11:49:42.899Z",
+    "updatedAt": "2026-06-04T09:18:12.094Z"
+  },
+  {
+    "id": "b1eeb0fc-fd18-4ca5-b826-ccf3de868a0f",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Copy of Monthly Newsletter",
+    "subject": "{{month}} Newsletter - What's New",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #ffffff;\">\n  <div style=\"background: #0f172a; padding: 30px; text-align: center;\">\n    <h1 style=\"color: #38bdf8; margin: 0; font-size: 24px;\">📬 Monthly Newsletter</h1>\n    <p style=\"color: #94a3b8; margin-top: 8px;\">{{month}} Edition</p>\n  </div>\n  <div style=\"padding: 30px;\">\n    <h2 style=\"color: #1e293b; border-bottom: 2px solid #38bdf8; padding-bottom: 10px;\">Top Stories This Month</h2>\n    <div style=\"margin: 20px 0; padding: 15px; background: #f1f5f9; border-radius: 8px;\">\n      <h3 style=\"color: #334155; margin-top: 0;\">🚀 Feature Spotlight</h3>\n      <p style=\"color: #64748b;\">Discover our latest features designed to boost your productivity and streamline your workflow.</p>\n    </div>\n    <div style=\"margin: 20px 0; padding: 15px; background: #f1f5f9; border-radius: 8px;\">\n      <h3 style=\"color: #334155; margin-top: 0;\">📊 Industry Insights</h3>\n      <p style=\"color: #64748b;\">Key trends and data-driven insights from the email marketing industry this month.</p>\n    </div>\n    <div style=\"margin: 20px 0; padding: 15px; background: #f1f5f9; border-radius: 8px;\">\n      <h3 style=\"color: #334155; margin-top: 0;\">💡 Pro Tips</h3>\n      <p style=\"color: #64748b;\">Expert advice to optimize your email campaigns and increase engagement rates.</p>\n    </div>\n    <div style=\"text-align: center; margin-top: 30px;\">\n      <a href=\"#\" style=\"background: #38bdf8; color: #0f172a; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: bold;\">Read Full Newsletter</a>\n    </div>\n  </div>\n</div>",
+    "category": "newsletter",
+    "favorite": false,
+    "usageCount": 0,
+    "createdAt": "2026-06-04T14:56:40.501Z",
+    "updatedAt": "2026-06-04T14:56:40.501Z"
+  },
+  {
+    "id": "f7fc3401-9d54-421e-99a4-dae93fe3d586",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Copy of Copy of Monthly Newsletter",
+    "subject": "{{month}} Newsletter - What's New",
+    "body": "<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #ffffff;\">\n  <div style=\"background: #0f172a; padding: 30px; text-align: center;\">\n    <h1 style=\"color: #38bdf8; margin: 0; font-size: 24px;\">📬 Monthly Newsletter</h1>\n    <p style=\"color: #94a3b8; margin-top: 8px;\">{{month}} Edition</p>\n  </div>\n  <div style=\"padding: 30px;\">\n    <h2 style=\"color: #1e293b; border-bottom: 2px solid #38bdf8; padding-bottom: 10px;\">Top Stories This Month</h2>\n    <div style=\"margin: 20px 0; padding: 15px; background: #f1f5f9; border-radius: 8px;\">\n      <h3 style=\"color: #334155; margin-top: 0;\">🚀 Feature Spotlight</h3>\n      <p style=\"color: #64748b;\">Discover our latest features designed to boost your productivity and streamline your workflow.</p>\n    </div>\n    <div style=\"margin: 20px 0; padding: 15px; background: #f1f5f9; border-radius: 8px;\">\n      <h3 style=\"color: #334155; margin-top: 0;\">📊 Industry Insights</h3>\n      <p style=\"color: #64748b;\">Key trends and data-driven insights from the email marketing industry this month.</p>\n    </div>\n    <div style=\"margin: 20px 0; padding: 15px; background: #f1f5f9; border-radius: 8px;\">\n      <h3 style=\"color: #334155; margin-top: 0;\">💡 Pro Tips</h3>\n      <p style=\"color: #64748b;\">Expert advice to optimize your email campaigns and increase engagement rates.</p>\n    </div>\n    <div style=\"text-align: center; margin-top: 30px;\">\n      <a href=\"#\" style=\"background: #38bdf8; color: #0f172a; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: bold;\">Read Full Newsletter</a>\n    </div>\n  </div>\n</div>",
+    "category": "newsletter",
+    "favorite": false,
+    "usageCount": 0,
+    "createdAt": "2026-06-04T14:56:51.552Z",
+    "updatedAt": "2026-06-04T14:56:51.552Z"
+  }
+]

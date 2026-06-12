@@ -1,0 +1,500 @@
+[
+  {
+    "id": "c0711704-06a2-4e2f-ae82-404a4b9e3939",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "email_draft",
+    "description": "Saved draft: \"Partnership Opportunity with TechVentures\"",
+    "metadata": {},
+    "createdAt": "2026-06-03T12:26:03.381Z"
+  },
+  {
+    "id": "c0accb2f-a6d6-4756-9f4f-18b6da9699e2",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "type": "email_sent",
+    "description": "Sent email: \"Monthly Newsletter - June 2026\" to 8 recipients",
+    "metadata": {},
+    "createdAt": "2026-06-02T06:10:14.067Z"
+  },
+  {
+    "id": "c60affb9-719b-4ef8-9363-b1eac01d5c07",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "template_created",
+    "description": "Created template: \"Monthly Newsletter\"",
+    "metadata": {},
+    "createdAt": "2026-06-01T21:46:18.957Z"
+  },
+  {
+    "id": "d04b78a4-66f5-4977-8a82-0d12e6a64ca0",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in from Chrome on macOS",
+    "metadata": {},
+    "createdAt": "2026-05-31T22:35:47.465Z"
+  },
+  {
+    "id": "104aa626-c4fe-4833-87d7-994426fe2576",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "template_created",
+    "description": "Created template: \"Professional Welcome Email\"",
+    "metadata": {},
+    "createdAt": "2026-05-31T07:38:03.324Z"
+  },
+  {
+    "id": "a808fdab-d01d-4aba-85ed-e3ec052c1614",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "campaign_created",
+    "description": "Created campaign: \"Summer Product Launch 2026\"",
+    "metadata": {},
+    "createdAt": "2026-05-30T17:49:29.186Z"
+  },
+  {
+    "id": "010d86ed-3633-417e-9e42-19bed5ae6f52",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "campaign_scheduled",
+    "description": "Scheduled campaign: \"Weekly Newsletter - Tech Digest\" for next Monday",
+    "metadata": {},
+    "createdAt": "2026-05-30T13:31:55.070Z"
+  },
+  {
+    "id": "52d6f722-ac44-4a1f-a30e-f2930b3bea8e",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "type": "campaign_created",
+    "description": "Created campaign: \"Black Friday Mega Sale\"",
+    "metadata": {},
+    "createdAt": "2026-05-27T15:26:48.962Z"
+  },
+  {
+    "id": "655ef454-a150-4cef-be4b-ef6869a23657",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "contact_added",
+    "description": "Added contact: Sarah Johnson (TechCorp Industries)",
+    "metadata": {},
+    "createdAt": "2026-05-25T20:50:24.327Z"
+  },
+  {
+    "id": "5769ef4d-7db9-4f52-b3f2-a85419770fa3",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "type": "template_duplicated",
+    "description": "Duplicated template: \"Product Launch Announcement\"",
+    "metadata": {},
+    "createdAt": "2026-05-24T12:07:38.825Z"
+  },
+  {
+    "id": "6dd7a499-34a8-45cc-b447-6baf71a245da",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "email_sent",
+    "description": "Sent email: \"Invoice #INV-2026-0847\" to david.wilson@nexuscorp.net",
+    "metadata": {},
+    "createdAt": "2026-05-21T17:56:09.780Z"
+  },
+  {
+    "id": "6d282ad3-f763-4930-89a9-c134cf7327f8",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "contact_added",
+    "description": "Added contact: Emily Sanders (Horizon Media Group)",
+    "metadata": {},
+    "createdAt": "2026-05-20T12:54:05.541Z"
+  },
+  {
+    "id": "8da69ef1-1ae2-4608-b68c-15a92fb222b1",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "email_sent",
+    "description": "Sent email: \"Product Launch Announcement\" to mike.chen@innovatelab.io",
+    "metadata": {},
+    "createdAt": "2026-05-14T19:29:16.635Z"
+  },
+  {
+    "id": "61892a56-6293-4d7b-b274-8ed326fc0ce4",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "type": "email_sent",
+    "description": "Sent email: \"Q3 Marketing Strategy Review\" to sarah.johnson@techcorp.com",
+    "metadata": {},
+    "createdAt": "2026-05-13T03:36:26.761Z"
+  },
+  {
+    "id": "90902212-46a2-4a43-8dfc-f895f1d6e7fb",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "type": "register",
+    "description": "Account created successfully",
+    "metadata": {},
+    "createdAt": "2026-05-13T02:54:37.890Z"
+  },
+  {
+    "id": "dfa3d9f6-06e4-4726-922f-e5d614b3ddcc",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "type": "contact_imported",
+    "description": "Imported 12 contacts from CSV file",
+    "metadata": {},
+    "createdAt": "2026-05-12T20:13:18.549Z"
+  },
+  {
+    "id": "d7ea755e-429e-4ce1-914a-2e7be8df58a2",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "profile_updated",
+    "description": "Updated profile: changed notification preferences",
+    "metadata": {},
+    "createdAt": "2026-05-07T17:29:13.520Z"
+  },
+  {
+    "id": "dcf6c650-598d-48e2-a7b0-464c53626656",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "type": "campaign_completed",
+    "description": "Campaign completed: \"Summer Product Launch 2026\" - 10 emails sent",
+    "metadata": {},
+    "createdAt": "2026-05-06T23:40:50.567Z"
+  },
+  {
+    "id": "33c94ffd-4b80-445f-9cb1-5febdf988c2d",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in from Safari on iPhone",
+    "metadata": {},
+    "createdAt": "2026-05-06T22:08:04.941Z"
+  },
+  {
+    "id": "b6c35582-2b32-4e52-a49d-bac257314789",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "contact_added",
+    "description": "Added contact: Michael Chen (InnovateLab)",
+    "metadata": {},
+    "createdAt": "2026-05-06T16:12:45.816Z"
+  },
+  {
+    "id": "d17e6286-8ba3-4b42-ad20-fbb881adc885",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T14:23:35.568Z",
+    "updatedAt": "2026-06-04T14:23:35.568Z"
+  },
+  {
+    "id": "86a1029d-8d80-48ec-b9a0-d4c2d8d6946e",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T14:27:58.651Z",
+    "updatedAt": "2026-06-04T14:27:58.651Z"
+  },
+  {
+    "id": "6c19b21b-c8c9-4fd7-8064-57e77180de0f",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T14:29:03.752Z",
+    "updatedAt": "2026-06-04T14:29:03.752Z"
+  },
+  {
+    "id": "8275df19-ea50-4dcf-b53a-998152e96001",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T14:31:18.665Z",
+    "updatedAt": "2026-06-04T14:31:18.665Z"
+  },
+  {
+    "id": "369baa15-eb2d-4d47-8f88-eec62697df58",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T14:31:28.778Z",
+    "updatedAt": "2026-06-04T14:31:28.778Z"
+  },
+  {
+    "id": "48d78faf-1598-4bb3-85ad-2a8d72121467",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T14:36:01.620Z",
+    "updatedAt": "2026-06-04T14:36:01.620Z"
+  },
+  {
+    "id": "2da5013e-fcb7-4e3d-a618-26d31df34544",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T14:38:17.902Z",
+    "updatedAt": "2026-06-04T14:38:17.902Z"
+  },
+  {
+    "id": "6b2be0ff-8985-4396-bba4-482b6e90c524",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T14:38:21.259Z",
+    "updatedAt": "2026-06-04T14:38:21.259Z"
+  },
+  {
+    "id": "ac7a05fd-4e6b-4e2e-9edd-26324d8e9b74",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T14:43:22.046Z",
+    "updatedAt": "2026-06-04T14:43:22.046Z"
+  },
+  {
+    "id": "3fff9694-0c35-4c6c-9937-cb094b595365",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "email_sent",
+    "description": "Sent email: \"tetsing\" to wizardoo9009950095@gmail.com",
+    "metadata": {
+      "emailId": "ab2cc5d8-59b6-4ddb-9494-1f1494b6557f",
+      "recipients": [
+        "wizardoo9009950095@gmail.com"
+      ]
+    },
+    "createdAt": "2026-06-04T14:55:06.425Z",
+    "updatedAt": "2026-06-04T14:55:06.425Z"
+  },
+  {
+    "id": "dc23c5d9-7b2f-4dc3-bb34-5cfcf06eec55",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "template_duplicated",
+    "description": "Duplicated template: \"Monthly Newsletter\"",
+    "metadata": {
+      "originalId": "46de2d9e-2c1f-4f03-9c1a-5bc242e53033",
+      "duplicateId": "b1eeb0fc-fd18-4ca5-b826-ccf3de868a0f"
+    },
+    "createdAt": "2026-06-04T14:56:40.502Z",
+    "updatedAt": "2026-06-04T14:56:40.502Z"
+  },
+  {
+    "id": "fc67f7f4-6880-402c-a3ea-d25aec903b20",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "template_duplicated",
+    "description": "Duplicated template: \"Copy of Monthly Newsletter\"",
+    "metadata": {
+      "originalId": "b1eeb0fc-fd18-4ca5-b826-ccf3de868a0f",
+      "duplicateId": "f7fc3401-9d54-421e-99a4-dae93fe3d586"
+    },
+    "createdAt": "2026-06-04T14:56:51.553Z",
+    "updatedAt": "2026-06-04T14:56:51.553Z"
+  },
+  {
+    "id": "2c6e8b8b-2343-4239-9f26-56c12c9ce13f",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "contact_added",
+    "description": "Added contact: Priyanshu Singh (Galgotias University)",
+    "metadata": {
+      "contactId": "ad5e5221-b5ba-43fa-a7cf-d50fa80d4ad9"
+    },
+    "createdAt": "2026-06-04T15:01:01.436Z",
+    "updatedAt": "2026-06-04T15:01:01.436Z"
+  },
+  {
+    "id": "663b8556-dde9-45cb-8c0e-167c7c87a475",
+    "userId": "4653fd6a-c059-48da-82e7-994c0c1e0d79",
+    "type": "register",
+    "description": "Account created successfully",
+    "metadata": {
+      "email": "priyanshu@gmail.com"
+    },
+    "createdAt": "2026-06-04T15:01:55.005Z",
+    "updatedAt": "2026-06-04T15:01:55.005Z"
+  },
+  {
+    "id": "3ea66f0b-4da2-483c-af02-efe8697d98d0",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T15:02:36.584Z",
+    "updatedAt": "2026-06-04T15:02:36.584Z"
+  },
+  {
+    "id": "d4a216f0-ce3a-40d3-8491-9949c853fdf2",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "campaign_created",
+    "description": "Created campaign: \"College Placement\"",
+    "metadata": {
+      "campaignId": "0942904e-d528-482f-8141-150752d23181"
+    },
+    "createdAt": "2026-06-04T15:05:58.694Z",
+    "updatedAt": "2026-06-04T15:05:58.694Z"
+  },
+  {
+    "id": "477b073c-8e05-4b9c-ab6a-237badf8603c",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "campaign_scheduled",
+    "description": "Scheduled campaign: \"College Placement\" for 1/28/2004",
+    "metadata": {
+      "campaignId": "0942904e-d528-482f-8141-150752d23181",
+      "scheduledAt": "2004-01-28T01:11"
+    },
+    "createdAt": "2026-06-04T15:07:40.030Z",
+    "updatedAt": "2026-06-04T15:07:40.030Z"
+  },
+  {
+    "id": "3f6e4a56-23c2-4ec2-a615-3664de51ba23",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T15:07:54.872Z",
+    "updatedAt": "2026-06-04T15:07:54.872Z"
+  },
+  {
+    "id": "9a2e6b00-8680-442c-bc88-b94cd7df4420",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "campaign_scheduled",
+    "description": "Scheduled campaign: \"College Placement\" for 6/7/2026",
+    "metadata": {
+      "campaignId": "0942904e-d528-482f-8141-150752d23181",
+      "scheduledAt": "2026-06-07T14:09"
+    },
+    "createdAt": "2026-06-04T15:07:58.438Z",
+    "updatedAt": "2026-06-04T15:07:58.438Z"
+  },
+  {
+    "id": "47d25545-0fc1-4133-8d76-826e4555a5fc",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "campaign_created",
+    "description": "Created campaign: \"College Placement\"",
+    "metadata": {
+      "campaignId": "03855c1b-5fcc-4880-a035-3ab285282c1b"
+    },
+    "createdAt": "2026-06-04T15:11:38.264Z",
+    "updatedAt": "2026-06-04T15:11:38.264Z"
+  },
+  {
+    "id": "52fa7317-21c5-4d4d-a814-b55a23a0aad0",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "campaign_scheduled",
+    "description": "Scheduled campaign: \"College Placement\" for 2/20/2027",
+    "metadata": {
+      "campaignId": "03855c1b-5fcc-4880-a035-3ab285282c1b",
+      "scheduledAt": "2027-02-20T13:23"
+    },
+    "createdAt": "2026-06-04T15:12:07.538Z",
+    "updatedAt": "2026-06-04T15:12:07.538Z"
+  },
+  {
+    "id": "f9800a79-fbbe-4494-b624-48fd27e25ff6",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-04T15:22:59.203Z",
+    "updatedAt": "2026-06-04T15:22:59.203Z"
+  },
+  {
+    "id": "de3d1acd-92a7-49fe-94c9-6c91d1469137",
+    "userId": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "type": "register",
+    "description": "Account created successfully",
+    "metadata": {
+      "email": "pg05974@gmail.com"
+    },
+    "createdAt": "2026-06-05T05:50:05.451Z",
+    "updatedAt": "2026-06-05T05:50:05.451Z"
+  },
+  {
+    "id": "9739a730-8644-4cba-a8fa-f2e87b0f970e",
+    "userId": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "type": "contact_added",
+    "description": "Added contact: Priyanshu Gupta (Galgotias)",
+    "metadata": {
+      "contactId": "b24dfbbd-c63f-4034-a8ad-7d2ac5568914"
+    },
+    "createdAt": "2026-06-05T05:51:18.256Z",
+    "updatedAt": "2026-06-05T05:51:18.256Z"
+  },
+  {
+    "id": "98217803-7bac-4b30-81f5-7657793e18f7",
+    "userId": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "type": "campaign_created",
+    "description": "Created campaign: \"cgdcg\"",
+    "metadata": {
+      "campaignId": "146cdab4-04bb-4359-8b72-89e514aacb65"
+    },
+    "createdAt": "2026-06-05T05:52:05.373Z",
+    "updatedAt": "2026-06-05T05:52:05.373Z"
+  },
+  {
+    "id": "38327ba2-ff94-4bfb-98f8-da7183cccca5",
+    "userId": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "type": "contact_added",
+    "description": "Added contact: papa (tirupati)",
+    "metadata": {
+      "contactId": "ba89eb96-8188-4b1a-8d14-8d8a9351b4cc"
+    },
+    "createdAt": "2026-06-05T05:53:19.003Z",
+    "updatedAt": "2026-06-05T05:53:19.003Z"
+  },
+  {
+    "id": "b840918f-b2d0-42f2-9307-03278a1e3ae9",
+    "userId": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "type": "campaign_created",
+    "description": "Created campaign: \"jhj\"",
+    "metadata": {
+      "campaignId": "5cbffa4f-4643-4c56-9bff-7bdf0848e5b2"
+    },
+    "createdAt": "2026-06-05T05:54:04.696Z",
+    "updatedAt": "2026-06-05T05:54:04.696Z"
+  },
+  {
+    "id": "654e4446-4a35-408a-aace-37d09ea0ee7e",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-05T05:55:34.045Z",
+    "updatedAt": "2026-06-05T05:55:34.045Z"
+  },
+  {
+    "id": "ead7e7fb-866c-4ced-9100-c4c0b61ebb6d",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-11T08:12:16.006Z",
+    "updatedAt": "2026-06-11T08:12:16.006Z"
+  },
+  {
+    "id": "9d7f6b60-8563-4086-bc80-f571ff045a45",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "type": "login",
+    "description": "Logged in successfully",
+    "metadata": {
+      "email": "admin@mailmaster.com"
+    },
+    "createdAt": "2026-06-11T17:40:44.319Z",
+    "updatedAt": "2026-06-11T17:40:44.319Z"
+  }
+]

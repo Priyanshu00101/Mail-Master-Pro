@@ -1,0 +1,543 @@
+[
+  {
+    "id": "42c3cda4-bacc-488d-aa22-fac487783b55",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Sarah Johnson",
+    "email": "sarah.johnson@techcorp.com",
+    "phone": "+1-555-0101",
+    "company": "TechCorp Industries",
+    "groups": [
+      "Clients",
+      "VIP"
+    ],
+    "tags": [
+      "tech",
+      "enterprise"
+    ],
+    "notes": "Key contact at TechCorp Industries. Engaged with our platform since May 2026.",
+    "favorite": true,
+    "createdAt": "2026-05-14T13:42:18.568Z",
+    "updatedAt": "2026-05-31T20:10:07.028Z"
+  },
+  {
+    "id": "acd6eaa7-ac58-4205-acbb-a540623c309e",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Michael Chen",
+    "email": "mike.chen@innovatelab.io",
+    "phone": "+1-555-0102",
+    "company": "InnovateLab",
+    "groups": [
+      "Partners",
+      "Tech"
+    ],
+    "tags": [
+      "startup",
+      "ai"
+    ],
+    "notes": "Key contact at InnovateLab. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-06-03T17:04:28.301Z",
+    "updatedAt": "2026-05-30T04:21:02.917Z"
+  },
+  {
+    "id": "795123af-b934-47f0-a572-d7d5dac85a5d",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Lisa Patel",
+    "email": "lisa.patel@globalreach.com",
+    "phone": "+1-555-0103",
+    "company": "GlobalReach Media",
+    "groups": [
+      "Clients",
+      "Marketing"
+    ],
+    "tags": [
+      "media",
+      "marketing"
+    ],
+    "notes": "Key contact at GlobalReach Media. Engaged with our platform since June 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-24T10:52:24.948Z",
+    "updatedAt": "2026-06-03T13:10:29.839Z"
+  },
+  {
+    "id": "b361eb80-d95a-473e-b3cf-2c0e81a503cb",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "David Wilson",
+    "email": "david.wilson@nexuscorp.net",
+    "phone": "+1-555-0104",
+    "company": "Nexus Corporation",
+    "groups": [
+      "Clients"
+    ],
+    "tags": [
+      "enterprise",
+      "finance"
+    ],
+    "notes": "Key contact at Nexus Corporation. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-24T13:35:27.963Z",
+    "updatedAt": "2026-06-01T00:00:31.255Z"
+  },
+  {
+    "id": "199d3252-255f-4ab5-85cd-2b0698b0e6ee",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Emma Garcia",
+    "email": "emma.garcia@brightpath.org",
+    "phone": "+1-555-0105",
+    "company": "BrightPath Foundation",
+    "groups": [
+      "Non-profit",
+      "Newsletter"
+    ],
+    "tags": [
+      "nonprofit",
+      "education"
+    ],
+    "notes": "Key contact at BrightPath Foundation. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-21T15:49:05.241Z",
+    "updatedAt": "2026-06-01T11:00:43.992Z"
+  },
+  {
+    "id": "ab82a307-2d15-4756-9d89-d1160c0812cd",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "James Brown",
+    "email": "james.brown@digitaledge.co",
+    "phone": "+1-555-0106",
+    "company": "Digital Edge Solutions",
+    "groups": [
+      "Partners",
+      "Tech"
+    ],
+    "tags": [
+      "saas",
+      "cloud"
+    ],
+    "notes": "Key contact at Digital Edge Solutions. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-16T18:39:54.889Z",
+    "updatedAt": "2026-06-02T17:45:42.791Z"
+  },
+  {
+    "id": "6a50d795-e546-4582-b85d-6bfe2701320a",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Olivia Taylor",
+    "email": "olivia.taylor@startupzone.com",
+    "phone": "+1-555-0107",
+    "company": "StartupZone Accelerator",
+    "groups": [
+      "Partners"
+    ],
+    "tags": [
+      "startup",
+      "investment"
+    ],
+    "notes": "Key contact at StartupZone Accelerator. Engaged with our platform since June 2026.",
+    "favorite": true,
+    "createdAt": "2026-05-16T05:05:48.167Z",
+    "updatedAt": "2026-06-02T19:33:14.562Z"
+  },
+  {
+    "id": "df75067a-56dd-46f4-9d77-817f7aca598d",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Robert Martinez",
+    "email": "robert.martinez@cloudsync.io",
+    "phone": "+1-555-0108",
+    "company": "CloudSync Technologies",
+    "groups": [
+      "Tech",
+      "Clients"
+    ],
+    "tags": [
+      "cloud",
+      "infrastructure"
+    ],
+    "notes": "Key contact at CloudSync Technologies. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-27T05:04:53.218Z",
+    "updatedAt": "2026-06-03T22:07:50.067Z"
+  },
+  {
+    "id": "96a0b71e-6767-459c-baef-d1e3342423e9",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Amy Thompson",
+    "email": "amy.thompson@marketpro.com",
+    "phone": "+1-555-0109",
+    "company": "MarketPro Analytics",
+    "groups": [
+      "Clients",
+      "Marketing"
+    ],
+    "tags": [
+      "analytics",
+      "marketing"
+    ],
+    "notes": "Key contact at MarketPro Analytics. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-15T10:16:14.347Z",
+    "updatedAt": "2026-05-31T11:45:59.582Z"
+  },
+  {
+    "id": "d602e727-c07b-496a-9de8-8a7d6d072c57",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Christopher Anderson",
+    "email": "chris.anderson@webflow.dev",
+    "phone": "+1-555-0110",
+    "company": "WebFlow Development",
+    "groups": [
+      "Tech"
+    ],
+    "tags": [
+      "web",
+      "development"
+    ],
+    "notes": "Key contact at WebFlow Development. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-15T15:32:31.284Z",
+    "updatedAt": "2026-06-01T00:57:04.722Z"
+  },
+  {
+    "id": "14f081ac-16e7-47d7-8738-23d4f8216643",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Jennifer Lee",
+    "email": "jennifer.lee@datastream.ai",
+    "phone": "+1-555-0111",
+    "company": "DataStream AI",
+    "groups": [
+      "Tech",
+      "VIP"
+    ],
+    "tags": [
+      "ai",
+      "data"
+    ],
+    "notes": "Key contact at DataStream AI. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-12T07:52:35.553Z",
+    "updatedAt": "2026-06-03T16:31:47.436Z"
+  },
+  {
+    "id": "199fb148-23a8-49b5-84e7-c3c36295d8a4",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Mark Davis",
+    "email": "mark.davis@codeforge.io",
+    "phone": "+1-555-0112",
+    "company": "CodeForge Studios",
+    "groups": [
+      "Partners",
+      "Tech"
+    ],
+    "tags": [
+      "development",
+      "tools"
+    ],
+    "notes": "Key contact at CodeForge Studios. Engaged with our platform since June 2026.",
+    "favorite": false,
+    "createdAt": "2026-06-03T19:44:51.214Z",
+    "updatedAt": "2026-05-29T05:26:49.774Z"
+  },
+  {
+    "id": "27996601-0452-4b80-8fcc-55747239d79d",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Rachel White",
+    "email": "rachel.white@mediaworks.com",
+    "phone": "+1-555-0113",
+    "company": "MediaWorks Creative",
+    "groups": [
+      "Clients",
+      "Marketing"
+    ],
+    "tags": [
+      "design",
+      "creative"
+    ],
+    "notes": "Key contact at MediaWorks Creative. Engaged with our platform since May 2026.",
+    "favorite": true,
+    "createdAt": "2026-05-08T03:26:06.043Z",
+    "updatedAt": "2026-06-02T09:20:43.764Z"
+  },
+  {
+    "id": "564deddc-5b03-467e-a0f6-f316ea83c825",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Alexander Nguyen",
+    "email": "alex.nguyen@futuretech.net",
+    "phone": "+1-555-0114",
+    "company": "FutureTech Innovations",
+    "groups": [
+      "Tech",
+      "VIP"
+    ],
+    "tags": [
+      "innovation",
+      "research"
+    ],
+    "notes": "Key contact at FutureTech Innovations. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-14T00:51:37.412Z",
+    "updatedAt": "2026-06-01T06:57:49.807Z"
+  },
+  {
+    "id": "bddf9599-7f22-45c6-8b61-6fedffd209d4",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Sophia Clark",
+    "email": "sophia.clark@designhub.co",
+    "phone": "+1-555-0115",
+    "company": "DesignHub Creative",
+    "groups": [
+      "Partners"
+    ],
+    "tags": [
+      "design",
+      "ux"
+    ],
+    "notes": "Key contact at DesignHub Creative. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-11T22:12:12.814Z",
+    "updatedAt": "2026-05-29T10:44:43.621Z"
+  },
+  {
+    "id": "9dc62670-8d0a-4bdb-bad4-cdb8125eb46a",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Daniel Kim",
+    "email": "daniel.kim@quantumleap.com",
+    "phone": "+1-555-0116",
+    "company": "QuantumLeap Computing",
+    "groups": [
+      "Tech"
+    ],
+    "tags": [
+      "quantum",
+      "research"
+    ],
+    "notes": "Key contact at QuantumLeap Computing. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-15T12:25:46.679Z",
+    "updatedAt": "2026-05-31T12:12:43.561Z"
+  },
+  {
+    "id": "c813ea68-2b47-4b68-91fe-8a5b25a85ba7",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Maria Rodriguez",
+    "email": "maria.rodriguez@greenwave.org",
+    "phone": "+1-555-0117",
+    "company": "GreenWave Environmental",
+    "groups": [
+      "Non-profit",
+      "Newsletter"
+    ],
+    "tags": [
+      "environment",
+      "sustainability"
+    ],
+    "notes": "Key contact at GreenWave Environmental. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-24T06:33:49.262Z",
+    "updatedAt": "2026-06-03T10:36:40.400Z"
+  },
+  {
+    "id": "5676fc42-b649-4f44-9d22-9f3fc570aa74",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Thomas Harris",
+    "email": "thomas.harris@blueocean.vc",
+    "phone": "+1-555-0118",
+    "company": "Blue Ocean Ventures",
+    "groups": [
+      "VIP",
+      "Partners"
+    ],
+    "tags": [
+      "venture-capital",
+      "investment"
+    ],
+    "notes": "Key contact at Blue Ocean Ventures. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-06-01T10:18:25.331Z",
+    "updatedAt": "2026-06-04T03:06:25.566Z"
+  },
+  {
+    "id": "67f86d0e-8b95-4a35-bced-1db717b5847c",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Natalie Brooks",
+    "email": "natalie.brooks@sparkdigital.co",
+    "phone": "+1-555-0119",
+    "company": "Spark Digital Agency",
+    "groups": [
+      "Clients",
+      "Marketing"
+    ],
+    "tags": [
+      "agency",
+      "digital-marketing"
+    ],
+    "notes": "Key contact at Spark Digital Agency. Engaged with our platform since May 2026.",
+    "favorite": true,
+    "createdAt": "2026-05-19T05:44:56.609Z",
+    "updatedAt": "2026-05-31T21:31:14.009Z"
+  },
+  {
+    "id": "cac8520c-fc64-41ab-94fa-b452946f5a52",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "William Foster",
+    "email": "william.foster@irongate.io",
+    "phone": "+1-555-0120",
+    "company": "IronGate Security",
+    "groups": [
+      "Tech",
+      "Clients"
+    ],
+    "tags": [
+      "security",
+      "cybersecurity"
+    ],
+    "notes": "Key contact at IronGate Security. Engaged with our platform since June 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-12T23:04:59.540Z",
+    "updatedAt": "2026-06-02T14:04:13.641Z"
+  },
+  {
+    "id": "a5e59f6c-a47f-4cce-9931-ca1f309a91a7",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Ashley Morgan",
+    "email": "ashley.morgan@swiftcommerce.com",
+    "phone": "+1-555-0121",
+    "company": "SwiftCommerce",
+    "groups": [
+      "Clients"
+    ],
+    "tags": [
+      "ecommerce",
+      "retail"
+    ],
+    "notes": "Key contact at SwiftCommerce. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-28T23:58:00.217Z",
+    "updatedAt": "2026-06-01T18:10:11.434Z"
+  },
+  {
+    "id": "08b079c2-d375-404d-b145-0fa17f8f66d7",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Kevin Zhang",
+    "email": "kevin.zhang@neuralnet.ai",
+    "phone": "+1-555-0122",
+    "company": "NeuralNet Systems",
+    "groups": [
+      "Tech",
+      "Partners"
+    ],
+    "tags": [
+      "ai",
+      "machine-learning"
+    ],
+    "notes": "Key contact at NeuralNet Systems. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-17T20:36:49.768Z",
+    "updatedAt": "2026-05-29T20:09:23.449Z"
+  },
+  {
+    "id": "9a6e0131-af64-4e21-aba6-42eb5e3fdea3",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Stephanie Adams",
+    "email": "stephanie.adams@peakperform.co",
+    "phone": "+1-555-0123",
+    "company": "Peak Performance Consulting",
+    "groups": [
+      "Clients"
+    ],
+    "tags": [
+      "consulting",
+      "hr"
+    ],
+    "notes": "Key contact at Peak Performance Consulting. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-06-01T19:33:39.656Z",
+    "updatedAt": "2026-06-02T14:03:32.032Z"
+  },
+  {
+    "id": "e7dfcf66-e487-4684-b198-87f6c05c5a82",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Ryan Cooper",
+    "email": "ryan.cooper@launchpad.dev",
+    "phone": "+1-555-0124",
+    "company": "Launchpad Development",
+    "groups": [
+      "Tech",
+      "Partners"
+    ],
+    "tags": [
+      "development",
+      "mobile"
+    ],
+    "notes": "Key contact at Launchpad Development. Engaged with our platform since May 2026.",
+    "favorite": false,
+    "createdAt": "2026-05-10T11:15:23.668Z",
+    "updatedAt": "2026-06-02T09:54:04.512Z"
+  },
+  {
+    "id": "41cc552e-be3b-4d85-8fbb-682d8ddfb5da",
+    "userId": "6a429b50-4e83-44b3-866a-86df533fceb7",
+    "name": "Emily Sanders",
+    "email": "emily.sanders@horizonmedia.com",
+    "phone": "+1-555-0125",
+    "company": "Horizon Media Group",
+    "groups": [
+      "Marketing",
+      "Newsletter"
+    ],
+    "tags": [
+      "media",
+      "publishing"
+    ],
+    "notes": "Key contact at Horizon Media Group. Engaged with our platform since May 2026.",
+    "favorite": true,
+    "createdAt": "2026-05-22T23:08:32.111Z",
+    "updatedAt": "2026-06-04T05:07:10.038Z"
+  },
+  {
+    "id": "ad5e5221-b5ba-43fa-a7cf-d50fa80d4ad9",
+    "userId": "339e37b2-a9f3-441e-8808-611a711fca17",
+    "name": "Priyanshu Singh",
+    "email": "wizardoo9009950095@gmail.com",
+    "phone": "08181869595",
+    "company": "Galgotias University",
+    "groups": [
+      "collegeplacement"
+    ],
+    "tags": [],
+    "notes": "",
+    "favorite": false,
+    "createdAt": "2026-06-04T15:01:01.435Z",
+    "updatedAt": "2026-06-04T15:01:01.435Z"
+  },
+  {
+    "id": "b24dfbbd-c63f-4034-a8ad-7d2ac5568914",
+    "userId": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "name": "Priyanshu Gupta",
+    "email": "pg05974@gmail.com",
+    "phone": "08218196105",
+    "company": "Galgotias",
+    "groups": [
+      "Student"
+    ],
+    "tags": [],
+    "notes": "",
+    "favorite": false,
+    "createdAt": "2026-06-05T05:51:18.235Z",
+    "updatedAt": "2026-06-05T05:51:18.235Z"
+  },
+  {
+    "id": "ba89eb96-8188-4b1a-8d14-8d8a9351b4cc",
+    "userId": "0f3875b7-49d7-4e87-b86c-acb109539bb0",
+    "name": "papa",
+    "email": "priyaaanshugupta0001@gmail.com",
+    "phone": "7505054834",
+    "company": "tirupati",
+    "groups": [
+      "Premium"
+    ],
+    "tags": [],
+    "notes": "",
+    "favorite": false,
+    "createdAt": "2026-06-05T05:53:18.995Z",
+    "updatedAt": "2026-06-05T05:53:18.995Z"
+  }
+]
